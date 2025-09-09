@@ -102,8 +102,8 @@
             const messageElement = document.getElementById("message");
 
             if (username === "testuser" && password === "password123") {
-                messageElement.style.color = "#28a745";
-                messageElement.textContent = "Login successful!";
+                // Redirect to the new page on successful login
+                window.location.href = 'welcome.html';
             } else {
                 messageElement.style.color = "#dc3545";
                 messageElement.textContent = "Invalid credentials. Please try again.";
